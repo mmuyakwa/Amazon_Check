@@ -3,7 +3,7 @@ bs4==0.0.2
 certifi==2026.11.20
 chardet==7.7.0
 configparser==7.3.0
-idna==3.20
+idna==3.21
 protobuf==7.36.2
 PyMySQL==1.2.4
 requests==2.34.2
